@@ -1,0 +1,14 @@
+interface:
+  display_name: Guide My Learning
+  short_description: Derive solutions one example and one hint at a time
+  default_prompt: Use $guide-my-learning to help me work this out from first principles,
+    one hint at a time.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
